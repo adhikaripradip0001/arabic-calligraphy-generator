@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.glass-card {
+  background: linear-gradient(140deg, rgba(16, 16, 16, 0.9), rgba(8, 8, 8, 0.8));
+  border: 1px solid rgba(217, 174, 76, 0.26);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+.gold-gradient {
+  background: linear-gradient(130deg, #f3d27f 5%, #d9ae4c 45%, #fef3c9 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-title {
+  font-family: "Cinzel", serif;
+  letter-spacing: 0.04em;
+}

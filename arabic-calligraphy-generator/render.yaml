@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: arabic-calligraphy-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -b 0.0.0.0:$PORT app:app
+    envVars:
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: CORS_ORIGINS
+        value: https://your-frontend-domain.vercel.app
